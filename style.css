@@ -1,0 +1,67 @@
+
+body {
+    margin: 10px;
+    padding: 0;
+}
+h1 {
+    text-align: center;
+    letter-spacing: 3px;
+    color :blue;
+    font-weight: bolder;
+}
+.koutakia {
+    width: 360px;
+    height:auto;
+	margin: 20px auto;
+	text-align: center;
+    background-color: aquamarine;
+    padding:10px 10px 20px 10px;
+}
+form{
+    width:100%;
+    display:flex; justify-content: center;
+    flex-direction: column;
+    margin:auto
+}
+input{
+    border: 2px solid coral;
+    border-radius:9px;
+    height:40px;
+}
+label{
+    padding:6px;
+}
+textarea{
+    border:2px solid coral;
+    border-radius: 9px;
+}
+.submit{
+    width:30%;
+	height:370px;
+    margin:auto;
+    cursor:pointer;
+    background-color: coral;
+    color:rgb(9, 62, 62);
+}
+.submit:hover{
+    background-color: azure;
+    color:coral;
+}
+.reset{
+    width:30%;
+    margin:auto;
+    cursor:pointer;
+}
+.lalala{
+    text-align: center;
+}
+table{
+    text-align: center;
+}
+
+/*Responsive Design*/
+@media(max-width:768) {
+	nav ul{
+		flex-direction:column;
+	}
+}
